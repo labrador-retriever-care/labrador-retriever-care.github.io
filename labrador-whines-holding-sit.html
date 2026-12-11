@@ -317,14 +317,26 @@ img{max-width:100%;height:auto}
 
 
 
+<link rel="stylesheet" href="/assets/lfg/labrador-field-guide.css">
+<script defer src="/assets/lfg/labrador-field-guide.js"></script>
 </head>
-<body>
-<header class="sc-topbar">
-  <div class="sc-topbar-inner">
-    <a class="sc-topbar-brand" href="/">Labrador Retriever Care <span>Vol. I</span></a>
-    <nav aria-label="Main"><ul class="sc-topbar-nav"><li><a href="/blog.html">All guides</a></li><li><a href="/blog.html#care">Daily Care</a></li><li><a href="/blog.html#behavior">Behavior & Training</a></li><li><a href="/blog.html#guides">Breed Guides</a></li><li class="cta"><a href="/labrador-coat-color-calculator.html">Coat Color Calculator</a></li></ul></nav>
-    <details class="vol"><summary>Browse</summary><nav class="vol-panel" aria-label="Mobile"><a href="/blog.html">All guides</a><a href="/blog.html#care">Daily Care</a><a href="/blog.html#behavior">Behavior & Training</a><a href="/blog.html#guides">Breed Guides</a><div class="minor"><a href="/about.html">About</a><a href="/contact.html">Contact</a><a href="/editorial-policy.html">Editorial policy</a><a href="/sitemap.html">Sitemap</a></div></nav></details>
-  </div>
+<body class="lfg" data-lfg-site="labrador-retriever-care" data-lfg-template="field-guide" data-lfg-version="1.0.0" data-lfg-page="article" data-lfg-content="labrador-whines-holding-sit">
+<header class="lfg-header">
+<div class="lfg-header-in">
+<a class="lfg-brand" href="/"><b>Labrador</b><small>Retriever Care</small></a>
+<nav class="lfg-nav" aria-label="Main">
+<a href="/blog.html" aria-current="page">All guides</a>
+<a href="/blog.html#care">Daily care</a>
+<a href="/blog.html#behavior">Behavior</a>
+<a href="/blog.html#guides">Breed</a>
+<a class="lfg-cta" data-lfg-cta="nav" href="/labrador-coat-color-calculator.html">Coat calculator &rarr;</a>
+</nav>
+<details class="lfg-menu"><summary>Menu</summary><nav aria-label="Mobile">
+<a data-lfg-cta="nav_mobile" href="/labrador-coat-color-calculator.html">Coat calculator <span aria-hidden="true">&rarr;</span></a>
+<a href="/blog.html">All guides</a><a href="/blog.html#care">Daily care</a><a href="/blog.html#behavior">Behavior</a><a href="/blog.html#guides">Breed</a>
+<p class="lfg-menu-more"><a href="/about.html">About</a><a href="/contact.html">Contact</a><a href="/editorial-policy.html">Editorial policy</a><a href="/sitemap.html">Sitemap</a></p>
+</nav></details>
+</div>
 </header>
 
 
@@ -591,11 +603,13 @@ f.dispatchEvent(new Event('submit',{cancelable:true}));
 
 
 
-<footer class="sc-footer">
-  <div class="sc-footer-inner">
-    <div><a class="brand" href="/">Labrador Retriever Care</a><p>Practical, evidence-based guides for Labrador Retriever owners on care, training, behavior and everyday life. Written with AI assistance, checked by a person before publication. Not a veterinary clinic.</p><p>&copy; 2026 Labrador Retriever Care</p></div>
-    <nav class="sc-footer-nav" aria-label="Footer"><a href="/blog.html">All guides</a><a href="/about.html">About</a><a href="/contact.html">Contact</a><a href="/editorial-policy.html">Editorial policy</a><a href="/disclosure.html">Disclosure</a><a href="/privacy.html">Privacy</a><a href="/sitemap.html">Sitemap</a></nav>
-  </div>
+<footer class="lfg-footer">
+<div class="lfg-footer-grid">
+<div class="lfg-footer-brand"><b>Labrador Retriever Care</b><p>Evidence-based guides on daily care, behavior, training and breed knowledge. Vol. I.</p><small>No affiliate links on this site</small></div>
+<div class="lfg-foot-col"><b>Guides</b><a href="/blog.html" data-lfg-cta="footer">All guides</a><a href="/blog.html#care">Daily care</a><a href="/blog.html#behavior">Behavior</a><a href="/blog.html#guides">Breed</a></div>
+<div class="lfg-foot-col"><b>Site</b><a href="/about.html">About</a><a href="/contact.html">Contact</a><a href="/editorial-policy.html">Editorial policy</a><a href="/privacy.html">Privacy</a></div>
+</div>
+<div class="lfg-footer-legal"><span>&copy; 2026 labrador-retriever-care.github.io &middot; Labrador Field Guide</span><span>Set in Fraunces &amp; Inter &middot; Field Guide v1</span></div>
 </footer>
 </body>
 </html>
