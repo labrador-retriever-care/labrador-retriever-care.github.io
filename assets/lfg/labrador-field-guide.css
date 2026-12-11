@@ -214,3 +214,11 @@ body.lfg .lfg-footer{padding-bottom:58px}
 .lfg-header,.lfg-progress,.lfg-sticky,.lfg-footer{display:none!important}
 body.lfg .layout{display:block;max-width:none;padding:0}
 }
+
+/* hard reset of the old process-step counters */
+body.lfg .steps{counter-reset:none;list-style:none;padding-left:0}
+body.lfg .steps::before{display:none!important;content:none!important}
+body.lfg .steps > li{counter-increment:none;padding:0 26px!important;position:static}
+body.lfg .steps > li::before{display:none!important;content:none!important}
+body.lfg .steps h3{overflow-wrap:anywhere}
+@media (max-width:820px){body.lfg .steps > li{padding:14px 0!important}}
